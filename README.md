@@ -4,6 +4,22 @@
 >
 > **Story:** the pipeline is the idea: audio in, stages for transcription, reasoning, and speech out, each swappable without rebuilding the agent. That composability is the same discipline our context-engineering work applies to text systems, carried into realtime media. The fork sits on the voice shelf beside LiveKit Agents, the two open frameworks worth evaluating side by side before any voice build commits. Upstream credit: Daily and the Pipecat community. License: BSD-2-Clause (see LICENSE). The upstream project is documented below.
 
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout en bout. Pipecat est un cadre ouvert pour les agents vocaux, les applications multimodales et l'intelligence artificielle en temps réel, maintenu par Daily et la communauté. Nous maintenons ce fork pour évaluer son architecture en pipeline, où la parole, la vision et les services de modèles se composent comme des étapes interchangeables, à côté de LiveKit Agents sur l'étagère vocale. Le crédit du projet revient à Daily et à la communauté Pipecat. La licence est BSD-2-Clause.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin. Pipecat es un marco abierto para agentes de voz, aplicaciones multimodales e inteligencia artificial en tiempo real, mantenido por Daily y la comunidad. Mantenemos este fork para evaluar su arquitectura en pipeline, donde el habla, la visión y los servicios de modelos se componen como etapas intercambiables, junto a LiveKit Agents en el estante de voz. El crédito del proyecto corresponde a Daily y a la comunidad Pipecat. La licencia es BSD-2-Clause.
+
+### Modifications and sync
+
+Modifications by Ovia Inc are documentation only: the header at the top of this README, expanded on December 11, 2026 with the studio definition and the French and Spanish editions above. No upstream code was changed in this pass, and no fork code was diverged. Sync status at this pass, verified December 11, 2026 by cross-repository compare: diverged, ahead 2 commits and behind upstream by 1,423 commits. No sync was applied in this pass; a reviewed sync is the recommendation.
+
 ---
 
 <h1><div align="center">
