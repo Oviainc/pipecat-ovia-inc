@@ -10,7 +10,7 @@ OVIA is a studio and a lab that designs, builds and runs technology for anyone, 
 
 ### OVIA en français
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout en bout. Pipecat est un cadre ouvert pour les agents vocaux, les applications multimodales et l'intelligence artificielle en temps réel, maintenu par Daily et la communauté. Nous maintenons ce fork pour évaluer son architecture en pipeline, où la parole, la vision et les services de modèles se composent comme des étapes interchangeables, à côté de LiveKit Agents sur l'étagère vocale. Le crédit du projet revient à Daily et à la communauté Pipecat. La licence est BSD-2-Clause.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. Pipecat est un cadre ouvert pour les agents vocaux, les applications multimodales et l'intelligence artificielle en temps réel, maintenu par Daily et la communauté. Nous maintenons ce fork pour évaluer son architecture en pipeline, où la parole, la vision et les services de modèles se composent comme des étapes interchangeables, à côté de LiveKit Agents sur l'étagère vocale. Le crédit du projet revient à Daily et à la communauté Pipecat. La licence est BSD-2-Clause.
 
 ### OVIA en español
 
